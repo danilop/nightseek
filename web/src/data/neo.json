@@ -1,25 +1,11 @@
 {
-  "fetchedAt": "2026-12-08T17:43:18.043Z",
-  "startDate": "2026-12-08",
-  "endDate": "2026-12-14",
+  "fetchedAt": "2026-12-09T20:00:54.852Z",
+  "startDate": "2026-12-09",
+  "endDate": "2026-12-15",
   "data": {
-    "2026-12-08": [
-      {
-        "name": "2016 NV",
-        "neoId": "3754386",
-        "isPotentiallyHazardous": true,
-        "estimatedDiameterKm": {
-          "min": 0.283501249,
-          "max": 0.6339280645
-        },
-        "closeApproachDate": "2026-Dec-08 18:43",
-        "missDistanceLunarDistances": 14.2444764546,
-        "relativeVelocityKmh": 37497.6708891635,
-        "absoluteMagnitude": 19.86
-      }
-    ],
     "2026-12-09": [],
     "2026-12-14": [],
+    "2026-12-15": [],
     "2026-12-10": [],
     "2026-12-11": [],
     "2026-12-12": [
