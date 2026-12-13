@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-12T21:38:22.432Z",
+  "fetchedAt": "2026-12-13T20:57:38.643Z",
   "hashes": {
-    "neo.json": "20bb433540c0",
-    "comets.json": "37b98bc1f966",
-    "donki.json": "04e8a362b017",
+    "neo.json": "52fec76a470e",
+    "comets.json": "2da95480dfcd",
+    "donki.json": "fd0942cd2051",
     "asteroids.json": "472d75092f66",
-    "ephemeris.json": "72f6758e289a"
+    "ephemeris.json": "a9d2e74df714"
   },
   "sources": {
-    "neo.json": "2026-12-12T21:38:13.380Z",
-    "comets.json": "2026-12-12T21:38:22.435Z",
-    "donki.json": "2026-12-12T21:38:14.109Z",
-    "ephemeris.json": "2026-12-12T21:38:22.425Z"
+    "neo.json": "2026-12-13T20:57:29.792Z",
+    "comets.json": "2026-12-13T20:57:38.645Z",
+    "donki.json": "2026-12-13T20:57:30.318Z",
+    "ephemeris.json": "2026-12-13T20:57:38.638Z"
   }
 }

@@ -1,28 +1,28 @@
 {
-  "fetchedAt": "2026-12-12T21:38:13.380Z",
-  "startDate": "2026-12-12",
-  "endDate": "2026-12-18",
+  "fetchedAt": "2026-12-13T20:57:29.792Z",
+  "startDate": "2026-12-13",
+  "endDate": "2026-12-19",
   "data": {
     "2026-12-18": [],
+    "2026-12-19": [
+      {
+        "name": "2018 FQ4",
+        "neoId": "3802084",
+        "isPotentiallyHazardous": false,
+        "estimatedDiameterKm": {
+          "min": 0.0101989386,
+          "max": 0.02280552
+        },
+        "closeApproachDate": "2026-Dec-19 00:36",
+        "missDistanceLunarDistances": 16.6730241105,
+        "relativeVelocityKmh": 37490.0820329617,
+        "absoluteMagnitude": 27.08
+      }
+    ],
     "2026-12-14": [],
     "2026-12-15": [],
     "2026-12-16": [],
     "2026-12-17": [],
-    "2026-12-12": [
-      {
-        "name": "2010 VQ",
-        "neoId": "3550139",
-        "isPotentiallyHazardous": false,
-        "estimatedDiameterKm": {
-          "min": 0.0075954757,
-          "max": 0.0169839999
-        },
-        "closeApproachDate": "2026-Dec-12 04:55",
-        "missDistanceLunarDistances": 4.5572098436,
-        "relativeVelocityKmh": 15478.4380722946,
-        "absoluteMagnitude": 27.72
-      }
-    ],
     "2026-12-13": []
   }
 }
