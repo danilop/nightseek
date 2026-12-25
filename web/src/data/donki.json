@@ -8,11 +8,16 @@
           "observedTime": "2026-12-24T06:00Z",
           "kpIndex": 5.67,
           "source": "NOAA"
+        },
+        {
+          "observedTime": "2026-12-24T21:00Z",
+          "kpIndex": 5.67,
+          "source": "NOAA"
         }
       ],
       "maxKp": 5.67
     }
   ],
   "solarFlares": [],
-  "fetchedAt": "2026-12-24T13:18:11.543Z"
+  "fetchedAt": "2026-12-25T13:07:17.790Z"
 }
