@@ -1,14 +1,28 @@
 {
-  "fetchedAt": "2026-12-28T15:40:41.493Z",
-  "startDate": "2026-12-28",
-  "endDate": "2027-01-03",
+  "fetchedAt": "2026-12-29T14:37:16.928Z",
+  "startDate": "2026-12-29",
+  "endDate": "2027-01-04",
   "data": {
     "2027-01-01": [],
     "2026-12-30": [],
     "2026-12-31": [],
     "2026-12-29": [],
+    "2027-01-04": [
+      {
+        "name": "2019 AY3",
+        "neoId": "3837644",
+        "isPotentiallyHazardous": false,
+        "estimatedDiameterKm": {
+          "min": 0.0457672667,
+          "max": 0.1023387195
+        },
+        "closeApproachDate": "2027-Jan-04 22:26",
+        "missDistanceLunarDistances": 19.8682143668,
+        "relativeVelocityKmh": 71973.7325504683,
+        "absoluteMagnitude": 23.82
+      }
+    ],
     "2027-01-03": [],
-    "2027-01-02": [],
-    "2026-12-28": []
+    "2027-01-02": []
   }
 }
