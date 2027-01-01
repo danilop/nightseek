@@ -1,23 +1,5 @@
 {
-  "geomagneticStorms": [
-    {
-      "gstID": "2026-12-24T03:00:00-GST-001",
-      "startTime": "2026-12-24T03:00Z",
-      "kpIndexes": [
-        {
-          "observedTime": "2026-12-24T06:00Z",
-          "kpIndex": 5.67,
-          "source": "NOAA"
-        },
-        {
-          "observedTime": "2026-12-24T21:00Z",
-          "kpIndex": 5.67,
-          "source": "NOAA"
-        }
-      ],
-      "maxKp": 5.67
-    }
-  ],
+  "geomagneticStorms": [],
   "solarFlares": [],
-  "fetchedAt": "2026-12-31T13:56:27.912Z"
+  "fetchedAt": "2027-01-01T14:33:54.684Z"
 }
